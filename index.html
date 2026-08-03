@@ -4,19 +4,42 @@
     <meta charset="UTF-8">
     <title>Ruckus Option 43 Hex Generator</title>
     <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: 0 auto; background-color: #f4f4f9; }
-        .container { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background-color: #f4f4f4; color: #333; }
+        .container { max-width: 1200px; margin: auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); }
+		.menu-link {
+            display: inline-block;
+            margin: 5px 0;
+            padding: 8px 15px;
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #007bff;
+            transition: background-color 0.3s;
+        }
+		
+        .menu-link:hover {
+            background-color: #e2e6ea;
+        }
         .form-group { margin-bottom: 15px; }
         label { display: block; font-weight: bold; margin-bottom: 5px; }
         select, input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
         .result-box { margin-top: 20px; padding: 15px; background: #e9ecef; border-left: 5px solid #007bff; white-space: pre-wrap; font-family: monospace; }
-        h2 { color: #333; }
+		h1 {
+            color: #d9534f;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h2>Ruckus Option 43 Hex Generator</h2>
+<p><a href="../portal/index.php" class="menu-link">☎ HOME</a></p>
+<p><a href="./index.html" class="menu-link">◀ API 새로 작성</a></p>
+    <h1>Ruckus Option 43 Hex Generator</h1>
     
     <div class="form-group">
         <label>Wireless Controller Type:</label>
@@ -27,11 +50,13 @@
     </div>
 
     <div class="form-group">
-        <label>Controller IP (separate by space):</label>
+        <label>Controller IP (최대4개, IP간 구분은 빈칸):</label>
         <input type="text" id="ipInput" placeholder="예: 192.168.0.1 192.168.0.2" oninput="generateHex()">
     </div>
 
     <div id="result" class="result-box">결과가 여기에 표시됩니다.</div>
+<p><a href="./index.html" class="menu-link">◀ API 새로 작성</a></p>
+<p><a href="../portal/index.php" class="menu-link">☎ HOME</a></p>
 </div>
 
 <script>
